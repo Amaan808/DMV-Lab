@@ -1,7 +1,7 @@
 Student Details
-Name: Shreyas Roy
+Name: Md Amaanullah Farooquee
 Course: B.Tech CSE
-Enrollment no.: A91005222001
+Enrollment no.: A91005222140
 University: Amity University Kolkata 
 Repository Overview
 This repository contains all the lab assignments completed as part of the Data Management & Visualization coursework. Each assignment demonstrates different concepts of data handling, visualization, and basic animation using Python.
